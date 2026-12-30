@@ -44,6 +44,18 @@
         </p>
       </div>
     </form>
+    <fieldset id="transfer" disabled>
+      <legend>Import or export settings</legend>
+      <button type="button" id="exportAll">Export all settings</button>
+      <button type="button" id="exportLists">Export exception lists only</button>
+      <p>
+        <label for="settingsJson">Copy the exported JSON or paste JSON to import.</label><br>
+        <textarea id="settingsJson" cols="50" rows="6" spellcheck="false"></textarea>
+      </p>
+      <button type="button" id="importSettings">Import JSON</button>
+      <p>Review imported values above and click Save to apply them.</p>
+    </fieldset>
+    <p id="message" role="status"></p>
     <script src="options.js"></script>
   </body>
 </html>
